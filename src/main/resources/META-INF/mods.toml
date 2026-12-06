@@ -36,6 +36,6 @@ and hurts you if you have no mask or the filters run out. Adds a Gas Detector.
 [[dependencies.${mod_id}]]
     modId="lostcities"
     mandatory=false
-    versionRange="[7.0.0,)"
+    versionRange="[0,)"
     ordering="NONE"
     side="BOTH"
